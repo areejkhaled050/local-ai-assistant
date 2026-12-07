@@ -1,0 +1,5 @@
+fastapi==0.111.0
+uvicorn[standard]
+requests
+gradio==4.28.3
+huggingface-hub==0.22.2
